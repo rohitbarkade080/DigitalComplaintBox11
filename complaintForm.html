@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Submit Complaint</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background-image:url("images/user-bg.jpg");
+background-size:cover;
+background-position:center;
+}
+
+.form-box{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+padding:40px;
+border-radius:12px;
+width:420px;
+box-shadow:0 10px 40px rgba(0,0,0,0.6);
+color:white;
+}
+
+h2{
+text-align:center;
+margin-bottom:25px;
+}
+
+.input-box{
+position:relative;
+margin:20px 0;
+}
+
+.input-box input,
+.input-box textarea{
+
+width:100%;
+padding:12px 40px;
+border:none;
+border-radius:6px;
+outline:none;
+font-size:15px;
+}
+
+.input-box textarea{
+resize:none;
+height:100px;
+}
+
+.input-box i{
+position:absolute;
+left:12px;
+top:12px;
+color:#555;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#007bff;
+border:none;
+border-radius:6px;
+font-size:16px;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+background:#0056b3;
+}
+
+.back{
+margin-top:15px;
+display:block;
+text-align:center;
+color:#eee;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="form-box">
+
+<h2><i class="fa-solid fa-pen"></i> Submit Complaint</h2>
+
+<form action="submitComplaint.jsp" method="post">
+
+<div class="input-box">
+<i class="fa-solid fa-heading"></i>
+<input type="text" name="subject" placeholder="Complaint Subject" required>
+</div>
+
+<div class="input-box">
+<i class="fa-solid fa-layer-group"></i>
+<input type="text" name="category" placeholder="Category (Student / Teacher / Public etc)">
+</div>
+
+<div class="input-box">
+<i class="fa-solid fa-message"></i>
+<textarea name="message" placeholder="Describe your complaint"></textarea>
+</div>
+
+<button type="submit">Submit Complaint</button>
+
+</form>
+
+<a class="back" href="userDashboard.jsp"> Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>

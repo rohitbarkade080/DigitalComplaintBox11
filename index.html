@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Digital Complaint Box</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Arial;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background-image:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("images/bg.jpg");
+background-size:cover;
+background-position:center;
+}
+
+.container{
+background:rgba(255,255,255,0.12);
+backdrop-filter:blur(12px);
+padding:50px 70px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 10px 40px rgba(0,0,0,0.6);
+}
+
+h1{
+color:white;
+margin-bottom:35px;
+font-size:40px;
+}
+
+.buttons{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+.user{
+background:#007bff;
+}
+
+.user:hover{
+background:#0056b3;
+transform:scale(1.08);
+}
+
+.register{
+background:#28a745;
+}
+
+.register:hover{
+background:#1e7e34;
+transform:scale(1.08);
+}
+
+.admin{
+background:#dc3545;
+}
+
+.admin:hover{
+background:#a71d2a;
+transform:scale(1.08);
+}
+
+.footer{
+margin-top:25px;
+color:#ddd;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>
+<i class="fa-solid fa-box"></i>
+Digital Complaint Box
+</h1>
+
+<div class="buttons">
+
+<a href="userLogin.html" class="btn user">
+<i class="fa-solid fa-user"></i>
+User Login
+</a>
+
+<a href="register.html" class="btn register">
+<i class="fa-solid fa-user-plus"></i>
+User Registration
+</a>
+
+<a href="adminLogin.html" class="btn admin">
+<i class="fa-solid fa-user-shield"></i>
+Admin Login
+</a>
+
+</div>
+
+<div class="footer">
+Online Complaint Management System
+</div>
+
+</div>
+
+</body>
+</html>
